@@ -1,1 +1,0 @@
-20220507_2000z use RRFSDAS in the hybrid 3DEnVAR (only applies to 19z-00z each day)
